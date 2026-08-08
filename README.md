@@ -18,3 +18,9 @@ ollama show <model>	Display model details	ollama show llama3.2
 ollama create	Create a custom model from a Modelfile	ollama create mymodel -f Modelfile
 ollama push	Push a model to the Ollama registry	ollama push username/mymodel
 ollama help	Show all commands	ollama help
+
+#Communication with AI agent about pods, containers, logs etc.
+![alt text](image.png)
+
+
+![alt text](image-1.png)
